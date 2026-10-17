@@ -2,6 +2,7 @@
 permalink: /publications/
 title: ""
 author_profile: true
+bracket_links: true
 redirect_from: 
   - "/publications.md"
   - "/publications.html"
@@ -10,9 +11,12 @@ redirect_from:
 Journal articles
 ------
 
+* <span class="talk-title">Bayesian local clustering of functional data via semi-Markovian random partitions</span>
+  <span class="talk-info">**Toto, G.**, Canale, A. (2026).</span>
+  <span class="talk-info">*Journal of Computational and Graphical Statistics*. [link](https://www.tandfonline.com/doi/abs/10.1080/10618600.2026.2748033)</span>
 * <span class="talk-title">Structured factorization for single-cell gene expression data</span>
   <span class="talk-info">Canale, A., Galtarossa, L., Risso, D., Schiavon, L., **Toto, G.** (2026).</span>
-  <span class="talk-info">*Journal of the Royal Statistical Society Series C: Applied Statistics*. [arXiv](https://arxiv.org/abs/2305.11669)</span>
+  <span class="talk-info">*Journal of the Royal Statistical Society Series C: Applied Statistics*. [link](https://academic.oup.com/jrsssc/advance-article/doi/10.1093/jrsssc/qlag009/8496295)</span>
 {: .talk-list}
 
 Conference proceedings
@@ -29,10 +33,7 @@ Conference proceedings
 Preprints
 ------
 
-* <span class="talk-title">Bayesian local clustering of functional data via semi-Markovian random partitions</span>
-  <span class="talk-info">**Toto, G.**, Canale, A. (2026).</span>
-  <span class="talk-info">Accepted. [arXiv](https://arxiv.org/abs/2503.08881)</span>
 * <span class="talk-title">Bayesian semiparametric multivariate density regression with coordinate-wise predictor selection</span>
   <span class="talk-info">**Toto, G.**, Müller, P., Sarkar, A. (202+).</span>
-  <span class="talk-info">Under review.</span>
+  <span class="talk-info">Under review. [arxiv](https://arxiv.org/abs/2604.08470)</span>
 {: .talk-list}

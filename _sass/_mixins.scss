@@ -51,3 +51,28 @@
     display: table;
   }
 }
+/*
+   Bracketed links: [link] instead of underline
+   ========================================================================== */
+
+@mixin bracket-links {
+  color: $link-color;
+  text-decoration: none;
+
+  &:not(.btn):not(:has(img))::before {
+    content: "[";
+  }
+
+  &:not(.btn):not(:has(img))::after {
+    content: "]";
+  }
+
+  &:hover {
+    color: $link-color-hover;
+    text-decoration: none;
+
+    img {
+      box-shadow: 0 0 10px rgba(#000, 0.25);
+    }
+  }
+}

@@ -2,6 +2,7 @@
 permalink: /presentations/
 title: ""
 author_profile: true
+bracket_links: true
 redirect_from: 
   - "/talks/"
   - "/talks.md"
@@ -35,14 +36,10 @@ Posters
   <span class="talk-info">BAYSM 2026, Chiba, Japan (June 2026)</span>
 * <span class="talk-title">Bayesian multivariate density regression with coordinate-wise predictor selection</span>
   <span class="talk-info">COTS, Austin, Texas (April 2026)</span>
-* <span class="talk-title">Bayesian multivariate density regression with coordinate-wise predictor selection</span>
   <span class="talk-info">SISBayes, Padova, Italy (September 2025)</span>
-* <span class="talk-title">Bayesian multivariate density regression with coordinate-wise predictor selection</span>
   <span class="talk-info">BNP 14, Los Angeles, California (June 2025)</span>
-* <span class="talk-title">Bayesian multivariate density regression with coordinate-wise predictor selection</span>
   <span class="talk-info">BOSS 2025, College Station, Texas (April 2025)</span>
 * <span class="talk-title">Local Bayesian clustering for functional data</span>
   <span class="talk-info">ISBA 2024, Venice, Italy (July 2024)</span>
-* <span class="talk-title">Local Bayesian clustering for functional data</span>
   <span class="talk-info">BAYSM 2024, Venice, Italy (June 2024)</span>
 {: .talk-list}

@@ -88,6 +88,10 @@
     }
   }
 
+  &.bracket-links a {
+    @include bracket-links;
+  }
+
   dt {
     margin-top: 1em;
     font-family: $sans-serif;
