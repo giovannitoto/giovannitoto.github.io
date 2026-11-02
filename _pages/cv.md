@@ -20,7 +20,7 @@ Education
 ------
 * Ph.D. in Statistics
   * Department of Statistical Sciences, University of Padova
-  * <ins>Period</ins>: Oct. 2022 - Sept. 2025
+  * <ins>Period</ins>: Oct. 2022 - Sept. 2025 (thesis defense: Jan. 2026)
   * <ins>Thesis</ins>: Bayesian Nonparametric Multiple Random Partition Models
   * <ins>Supervisor</ins>: Antonio Canale
   * <ins>Co-supervisors</ins>: Peter Müller, Abhra Sarkar
@@ -30,14 +30,12 @@ Education
   * <ins>Period</ins>: Oct. 2019 - March 2022
   * <ins>Thesis</ins>: A Topic Modeling Algorithm for Microblogs
   * <ins>Supervisor</ins>: Emanuele Di Buccio
-  * <ins>Final mark</ins>: 110/110 cum laude
 
 * Bachelor’s degree in Statistics for Technology and Science
   * Department of Statistical Sciences, University of Padova
   * <ins>Period</ins>: Oct. 2016 - Nov. 2019
   * <ins>Thesis</ins>: Design and Implementation of a Video Search Engine and a Graphical User Interface for Sentiment Analysis
   * <ins>Supervisors</ins>: Massimo Melucci, Emanuele Di Buccio
-  * <ins>Final mark</ins>: 101/110
 
 Visiting periods
 ------
@@ -50,9 +48,9 @@ Research activities
 * Research fellowship
   * Department of Statistical Sciences, University of Padova
   * <ins>Period</ins>: June 2022 - Oct. 2022
-  * <ins>Title</ins>: Development of R libraries for the implementation of Bayesian models for sc-RNA-seq data
+  * <ins>Title</ins>: Development of R libraries for the implementation of Bayesian models for scRNA-seq data
   * <ins>Supervisors</ins>: Antonio Canale, Davide Risso
-  * <ins>Duties</ins>: Implementation in `R` and `C++` of Bayesian models for sc-RNA-seq data.
+  * <ins>Duties</ins>: Implementation in `R` and `C++` of Bayesian models for scRNA-seq data.
 
 * Research fellowship
   * Department of Information Engineering, University of Padova
@@ -64,6 +62,7 @@ Research activities
 Awards
 ------
 * Best poster award at BAYSM 2026, Chiba, Japan (June 2026).
+* Travel award at BAYSM 2026, Chiba, Japan (June 2026).
 * Travel award at BNP 14, Los Angeles, CA, USA (June 2025).
 * Best poster award at ISBA 2024, Venice, Italy (July 2024).
 

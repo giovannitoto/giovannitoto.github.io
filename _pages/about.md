@@ -19,3 +19,4 @@ My research interests are
 * Factor modeling
 * Functional data analysis
 * Random partition models
+* Tensor factorization

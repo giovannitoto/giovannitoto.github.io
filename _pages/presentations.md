@@ -24,6 +24,8 @@ Contributed talks
 ------
 
 * <span class="talk-title">Condition matrix completion for polypharmacy medication information</span>
+  <span class="talk-info">CFE-CMStatistics 2026, Berlin, Germany (December 2026, upcoming)</span>
+* <span class="talk-title">Condition matrix completion for polypharmacy medication information</span>
   <span class="talk-info">ISBA 2026, Nagoya, Japan (July 2026)</span>
 * <span class="talk-title">A modular approach to topic modeling for heterogeneous documents</span>
   <span class="talk-info">IIR 2022, Milan, Italy (June 2022)</span>

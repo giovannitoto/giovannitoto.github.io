@@ -10,3 +10,9 @@ group :jekyll_plugins do
 end
 
 gem 'github-pages'
+
+# no longer bundled with Ruby >= 3.4, needed for local builds
+gem 'csv'
+gem 'base64'
+gem 'bigdecimal'
+gem 'logger'

@@ -27,7 +27,7 @@ Conference proceedings
   <span class="talk-info">*3rd IEEE Conference on Multimedia Information Processing and Retrieval, MIPR 2020*, Shenzhen, China, 177–180. [link](https://ieeexplore.ieee.org/abstract/document/9175513)</span>
 * <span class="talk-title">A modular approach to topic modeling for heterogeneous documents</span>
   <span class="talk-info">**Toto, G.**, Di Buccio, E. (2022).</span>
-  <span class="talk-info">*Proceedings of the 12th Italian Information Retrieval Workshop 2022*, Milan, Italy. [pdf](https://ceur-ws.org/Vol-3177/paper1.pdf)</span>
+  <span class="talk-info">*Proceedings of the 12th Italian Information Retrieval Workshop (IIR 2022)*, Milan, Italy. CEUR Workshop Proceedings, vol. 3177. [pdf](https://ceur-ws.org/Vol-3177/paper1.pdf)</span>
 {: .talk-list}
 
 Preprints
