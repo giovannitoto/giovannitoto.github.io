@@ -1,6 +1,7 @@
 ---
 permalink: /presentations/
 title: ""
+seo_title: "Presentations"
 author_profile: true
 bracket_links: true
 redirect_from: 

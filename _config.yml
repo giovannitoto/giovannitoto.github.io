@@ -11,7 +11,7 @@ locale                   : "en-US"
 title                    : "Giovanni Toto"
 title_separator          : "-"
 name                     : &name "Giovanni Toto"
-description              : &description "personal description"
+description              : &description "Giovanni Toto, Postdoctoral Associate in Statistics at the University of Texas at Austin. Research on Bayesian nonparametrics, factor models, and functional data analysis."
 url                      : https://giovannitoto.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "giovannitoto/giovannitoto.github.io"
@@ -142,6 +142,8 @@ social:
   type                   : # Person or Organization (defaults to Person)
   name                   : # If the user or organization name differs from the site's name
   links: # An array of links to social media profiles
+    - "https://scholar.google.com/citations?user=YBvfV7sAAAAJ"
+    - "https://github.com/giovannitoto"
 
 
 # Analytics

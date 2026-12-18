@@ -1,6 +1,7 @@
 ---
 permalink: /publications/
 title: ""
+seo_title: "Publications"
 author_profile: true
 bracket_links: true
 redirect_from: 
